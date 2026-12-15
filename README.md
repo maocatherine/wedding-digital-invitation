@@ -1,2 +1,2 @@
-# wedding-digital-invitation
+# wedding-einvite
 Test
